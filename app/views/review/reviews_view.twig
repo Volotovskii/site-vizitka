@@ -1,0 +1,10 @@
+<h1>{{ title }}</h1>
+<div class="reviews">
+    {% for review in reviews %}
+    <div class="review">
+        <h2>{{ review.name }}</h2>
+        <p>Рейтинг: {{ review.rating }}/5</p>
+        <p>{{ review.comment }}</p>
+    </div>
+    {% endfor %}
+</div>
