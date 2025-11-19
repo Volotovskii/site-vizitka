@@ -16,7 +16,7 @@
 1. **Склонируйте репозиторий:**
 
     ``` 
-    git clone https://github.com/yourusername/site-vizitka.git
+    git clone https://github.com/Volotovskii/site-vizitka.git 
     ```
 
 2. **Установите зависимости с помощью Composer:**
